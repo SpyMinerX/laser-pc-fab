@@ -4,6 +4,10 @@
 > copper-clad PCB settings. Your blanks, focus and machine will shift the numbers. Run the grid,
 > pick the best cell, and record it in `experiments/`.
 
+> **This project uses the F2 Ultra (dual-laser).** Go straight to the
+> [F2 Ultra grid](#xtool-f2-ultra-60-w-mopa-test-grid). The 5 W F2 section is kept for anyone else
+> using this repo.
+
 ## First, which F2 do you have?
 
 | Model | Infrared laser | What it means for PCBs |

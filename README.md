@@ -19,13 +19,28 @@ hardware/            test board: generator script, laser SVGs, BOM
 docs/
   experiment-guide.md   the step-by-step plan, from material test to working board
   starting-settings.md  FR4 start values and test grids for F2 / F2 Ultra
+  kicad-to-laser.md     how to turn your own KiCad boards into laser files
 experiments/
   README.md          log of all runs with the key result of each
   _template/         copy this for a new run (or use the script below)
   001-.../           one folder per run: report.md + images/
 tools/
   new-experiment.ps1 creates the next numbered experiment folder from the template
+  kicad2laser.py     KiCad board / Gerber -> laser SVGs (isolation, full clear, outline, preview)
 ```
+
+## Your own boards
+
+```powershell
+pip install -r requirements.txt
+python tools\kicad2laser.py path\to\board.kicad_pcb
+```
+
+See [docs/kicad-to-laser.md](docs/kicad-to-laser.md) for options and KiCad design rules.
+
+## Machine
+
+**xTool F2 Ultra, dual-laser**: 60 W MOPA fiber (1064 nm) for copper ablation, plus a 40 W blue diode.
 
 ## Quick start
 

@@ -17,7 +17,9 @@
 
 | Setting | Value |
 |---|---|
-| Laser source | fiber |
+| Machine | xTool F2 Ultra (dual) |
+| Laser source | 60 W MOPA IR |
+| Pulse width | ___ ns |
 | Mode | fill / engrave / material test |
 | Power | ___ % |
 | Speed | ___ mm/s |

@@ -6,3 +6,4 @@ desktop.ini
 .DS_Store
 # XCS project files can be large; commit them only if you want to
 # *.xcs
+laser_out/
