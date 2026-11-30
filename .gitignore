@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+Thumbs.db
+desktop.ini
+.DS_Store
+# XCS project files can be large; commit them only if you want to
+# *.xcs
