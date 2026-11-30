@@ -18,6 +18,7 @@ hardware/            test board: generator script, laser SVGs, BOM
   out/               laser_isolation.svg, laser_full_clear.svg, outline.svg, ...
 docs/
   experiment-guide.md   the step-by-step plan, from material test to working board
+  starting-settings.md  FR4 start values and test grids for F2 / F2 Ultra
 experiments/
   README.md          log of all runs with the key result of each
   _template/         copy this for a new run (or use the script below)
@@ -47,3 +48,7 @@ tools/
 | First working board | ⏳ |
 
 See [experiments/README.md](experiments/README.md) for the latest results.
+
+## License
+
+[MIT](LICENSE)

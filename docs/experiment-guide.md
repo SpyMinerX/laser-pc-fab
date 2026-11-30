@@ -29,6 +29,8 @@ usually because of something you didn't write down: focus, board cleanliness, or
 
 **Goal:** find the gentlest settings that remove copper completely without burning the substrate.
 
+👉 Start from the grids in [starting-settings.md](starting-settings.md). They're separate for the F2 (5 W IR) and the F2 Ultra (60 W MOPA).
+
 1. In xTool Creative Space (XCS), use the **material test** feature on a scrap blank, with fill or engrave mode.
    - Grid over **power × speed**. Keep the line interval fixed at first (for example 0.02 mm).
    - Number of passes: start with several. Copper reflects strongly.
